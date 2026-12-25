@@ -37,6 +37,24 @@ The project also explores alternative asset allocations using Markowitz's mean-v
 | Inflation and monetary tightening | Full year 2022 |
 | Hypothetical commodity supply shock | 252 simulated trading days, asset-level shocks and a 30% volatility increase |
 
+## Results
+
+The executed notebook contains 27 charts and numerical output. The common sample covers 3 January 2008 to 31 December 2025 (4,516 daily returns).
+
+### Portfolio performance
+
+![Historical portfolio wealth](portfolio_wealth.png)
+
+### Value at Risk
+
+![Comparison of one-day 99% Value at Risk estimates](var_comparison.png)
+
+### Historical stress tests
+
+![Portfolio drawdowns during historical stress periods](stress_drawdowns.png)
+
+The 2007–2009 stress scenario is unavailable for portfolios containing IBCX.DE because its price history begins in January 2008.
+
 ## Data and assumptions
 
 - Requested data range: January 2007 to December 2025, subject to ticker availability.
